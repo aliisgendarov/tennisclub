@@ -1,0 +1,27 @@
+.info-item {
+  flex: 1;
+  padding: 20px 24px 26px;
+  text-align: center;
+  background-color: #f4f9f5;
+  border: 1px solid #e2ebe4;
+  border-radius: 10px;
+}
+
+.info-icon {
+  display: block;
+  height: 44px;
+  margin: 0 auto 8px;
+}
+
+.info-item h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.info-item p {
+  font-size: 17px;
+  line-height: 1.4;
+  color: #4a4a4a;
+}
